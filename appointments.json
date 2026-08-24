@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1787520277949,
+    "service": "Corte",
+    "price": 45,
+    "duration": "30 min",
+    "barber": "Kaito",
+    "appt_date": "2026-08-24",
+    "appt_time": "08:00",
+    "client_name": "Cristian Emanoel Jaskulski",
+    "client_phone": "42999920945",
+    "client_email": "jaskulski2017@gmail.com",
+    "created_at": "2026-08-23T21:24:37.949Z"
+  }
+]
